@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CR Voting System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Class Representative Voting System</h1>
+
+<div class="container">
+
+    <h2>Select Your Candidate</h2>
+
+    <form id="voteForm">
+        <input type="radio" name="candidate" value="Alice"> Alice <br>
+        <input type="radio" name="candidate" value="Bob"> Bob <br>
+        <input type="radio" name="candidate" value="Charlie"> Charlie <br><br>
+
+        <button type="button" onclick="vote()">Vote</button>
+    </form>
+
+    <h2>Results</h2>
+    <p>Alice: <span id="aliceVotes">0</span></p>
+    <p>Bob: <span id="bobVotes">0</span></p>
+    <p>Charlie: <span id="charlieVotes">0</span></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
